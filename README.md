@@ -53,11 +53,7 @@ const elh0mbr3 = {
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elh0mbr3/elh0mbr3/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elh0mbr3/elh0mbr3/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/elh0mbr3/elh0mbr3/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elh0mbr3&theme=tokyonight" alt="elh0mbr3's contribution graph" />
 </p>
 
 ---
