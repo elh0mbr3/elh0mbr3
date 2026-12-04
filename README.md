@@ -12,16 +12,12 @@
 ---
 
 ### 🧑‍💻 About me
-
-```ts
-const elh0mbr3 = {
-  currentlyBuilding: ["vectorized-db", "CoreNPC"],
-  languages:         ["TypeScript", "Python", "Java", "C++"],
-  interests:         ["AI & similarity search", "game modding", "systems tooling"],
-  hackathons:        ["The Royal Hackaway 2026 🐟"],
-  funFact:           "I may be slow to respond — probably debugging something.",
-};
-```
+ 
+Hey, I'm elh0mbr3 👋 I like building things across the stack, from web apps to databases to Minecraft plugins.
+ 
+Right now I'm working on **vectorized-db**, a small vector database I'm writing from scratch in Python, and **CoreNPC**, a lightweight NPC plugin for Minecraft. I also built **salmon-race** at The Royal Hackaway 2026.
+ 
+I mostly write Python, Java and C++, and I'm into AI, similarity search and game modding.
 
 ---
 
