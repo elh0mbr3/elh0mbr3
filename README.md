@@ -11,7 +11,7 @@
 
 ---
 
-### 🧑‍💻 About me
+### About me
  
 Hey, I'm elh0mbr3 👋 I like building things across the stack, from web apps to databases to Minecraft plugins.
  
@@ -21,7 +21,7 @@ I mostly write Python, Java and C++, and I'm into AI, similarity search and game
 
 ---
 
-### 🛠️ Tech stack
+### Tech stack
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -31,18 +31,18 @@ I mostly write Python, Java and C++, and I'm into AI, similarity search and game
 
 ---
 
-### 🚀 Featured projects
+### Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🐟 **[salmon-race](https://github.com/elh0mbr3/salmon-race)** | Designed and built at **The Royal Hackaway 2026** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| 🧠 **[vectorized-db](https://github.com/elh0mbr3/vectorized-db)** | A lightweight, home-made vector database for AI-powered similarity search | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 🧍 **[CoreNPC](https://github.com/elh0mbr3/CoreNPC)** | A free, lightweight, modern NPC engine plugin for Minecraft | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| 🗂️ **[fileorganiser](https://github.com/elh0mbr3/fileorganiser)** | A tool for tidying up messy folders | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **[salmon-race](https://github.com/elh0mbr3/salmon-race)** | Designed and built at **The Royal Hackaway 2026** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **[vectorized-db](https://github.com/elh0mbr3/vectorized-db)** | A lightweight, home-made vector database for AI-powered similarity search | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **[CoreNPC](https://github.com/elh0mbr3/CoreNPC)** | A free, lightweight, modern NPC engine plugin for Minecraft | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **[fileorganiser](https://github.com/elh0mbr3/fileorganiser)** | A tool for tidying up messy folders | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 
 ---
 
-### 📊 GitHub stats
+### GitHub stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=elh0mbr3&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
@@ -54,7 +54,7 @@ I mostly write Python, Java and C++, and I'm into AI, similarity search and game
 
 ---
 
-### 🤝 Let's connect
+### Let's connect
 
 <p align="center">
   <a href="https://github.com/elh0mbr3"><img src="https://img.shields.io/badge/GitHub-elh0mbr3-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
