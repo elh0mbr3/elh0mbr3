@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="60" viewBox="0 0 328 60">
+  <style>
+    .text { 
+      font: 700 28px "Courier New", Courier, monospace;
+      fill: #1f6feb;
+    }
+  </style>
+
+  <clipPath id="reveal">
+    <rect x="20" y="0" height="60" width="0">
+      <animate attributeName="width"
+        dur="6s" 
+        repeatCount="indefinite"
+        calcMode="discrete"
+        values="0;13.8;30.6;47.4;64.2;81;97.8;114.6;131.4;148.2;165;181.8;198.6;215.4;232.2;249;
+        272.8;272.8;272.8;272.8;272.8;272.8;272.8;272.8;272.8;272.8;272.8;272.8;272.8;272.8"/>
+    </rect>
+  </clipPath>
+
+  <text class="text" x="20" y="40" textLength="268.8" clip-path="url(#reveal)">Hi, I&#39;m elh0mbr3</text>
+</svg>
