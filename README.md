@@ -24,8 +24,9 @@ so a server can run many of them with very little performance cost.
 
 `Java` `Paper API` `PacketEvents` `Gradle`
 
-**[File Organiser](https://github.com/elh0mbr3/fileorganiser)**: a command-line tool that sorts a folder's files
-into subfolders by type. It previews every move first, never overwrites existing files and skips hidden files.
+**[Twinfold](https://github.com/elh0mbr3/twinfold)**: A file organiser with a C++ core and a C# desktop app. It sorts the files in a folder into subfolders by type, such as Documents, Images and Archives.
+
+> Work in progress. Features are being added step by step: the command-line tool works today, and the Avalonia desktop app is just starting.
 
 `C++17` `std::filesystem`
 
